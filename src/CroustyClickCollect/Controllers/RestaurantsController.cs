@@ -24,10 +24,21 @@ public class RestaurantsController : Controller
 
     TimeSpan maintenant = DateTime.Now.TimeOfDay;
 
+ TODO-S2-04
     foreach (Restaurant restaurant in restaurants)
     {
         restaurant.EstOuvertMaintenant = HorairesService.EstOuvert(
             restaurant.HeureOuverture, restaurant.HeureFermeture, maintenant);
+    
+
+    DateTime maintenant = DateTime.Now;
+
+    foreach (Restaurant restaurant in restaurants)
+    {
+        restaurant.EstOuvertMaintenant = HorairesService.EstOuvert(restaurant.Horaires, maintenant);
+    }
+        return View(restaurants);
+        main
     }
     return View(restaurants);
 }
