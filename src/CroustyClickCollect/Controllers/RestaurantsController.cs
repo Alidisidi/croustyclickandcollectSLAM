@@ -18,28 +18,18 @@ public class RestaurantsController : Controller
     }
 
     // Adresse : /Restaurants
-   public IActionResult Index()
-{
-    List<Restaurant> restaurants = _restaurants.GetTous();
-
-    TimeSpan maintenant = DateTime.Now.TimeOfDay;
-
- TODO-S2-04
-    foreach (Restaurant restaurant in restaurants)
+    public IActionResult Index()
     {
-        restaurant.EstOuvertMaintenant = HorairesService.EstOuvert(
-            restaurant.HeureOuverture, restaurant.HeureFermeture, maintenant);
-    
+        List<Restaurant> restaurants = _restaurants.GetTous();
 
-    DateTime maintenant = DateTime.Now;
+        TimeSpan maintenant = DateTime.Now.TimeOfDay;
 
-    foreach (Restaurant restaurant in restaurants)
-    {
-        restaurant.EstOuvertMaintenant = HorairesService.EstOuvert(restaurant.Horaires, maintenant);
-    }
+        foreach (Restaurant restaurant in restaurants)
+        {
+            restaurant.EstOuvertMaintenant = HorairesService.EstOuvert(
+                restaurant.HeureOuverture, restaurant.HeureFermeture, maintenant);
+        }
+
         return View(restaurants);
-        main
     }
-    return View(restaurants);
-}
 }
