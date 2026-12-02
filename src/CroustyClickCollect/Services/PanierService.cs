@@ -24,14 +24,24 @@ public static class PanierService
         return total;
     }
 
-    public static void Ajouter(List<LignePanier> panier, LignePanier nouvelle)
+   public static void Ajouter(List<LignePanier> panier, LignePanier nouvelle)
+{
+    if (panier is null || nouvelle is null)
     {
-        // TODO S3-03 (sprint 3) : ajouter un article au panier (C2, C3).
-        //   Consigne : si le panier contient déjà le même produit avec la même sauce,
-        //              augmenter sa quantité ; sinon, ajouter la nouvelle ligne à la liste.
-        //   Indice   : parcourez le panier avec foreach et comparez ProduitId ET SauceId.
-        //              Une méthode s'arrête tout de suite avec « return; ».
+        return;
     }
+
+    foreach (var ligne in panier)
+    {
+        if (ligne.ProduitId == nouvelle.ProduitId && ligne.SauceId == nouvelle.SauceId)
+        {
+            ligne.Quantite += nouvelle.Quantite;
+            return;
+        }
+    }
+
+    panier.Add(nouvelle);
+}
 
     public static decimal CalculerTotal(List<LignePanier> panier)
     {
