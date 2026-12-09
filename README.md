@@ -35,7 +35,9 @@ Projet collaboratif mené en méthode Agile/Scrum dans le cadre du BTS SIO optio
 ---
 <img width="945" height="447" alt="image" src="https://github.com/user-attachments/assets/be991ed9-fe7e-4ad4-be0e-b7d57f738765" />
 ---
-## Cette image qui montre le changement de prix quand on retire un produit avec le montant total 
+
+Cette image qui montre le changement de prix quand on retire un produit avec le montant total 
+
 ---
 <img width="945" height="418" alt="image" src="https://github.com/user-attachments/assets/3a09c22a-604a-4582-80c4-766e2827d3e0" />
 ---
