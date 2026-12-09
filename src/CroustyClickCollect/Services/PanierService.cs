@@ -62,8 +62,6 @@ public static class PanierService
     }
 
     public static bool PeutAjouter(List<LignePanier> panier, int quantite)
-    {
-      public static bool PeutAjouter(List<LignePanier> panier, int quantite)
 {
     return CompterArticles(panier) + quantite <= ArticlesMaximum;
 }
