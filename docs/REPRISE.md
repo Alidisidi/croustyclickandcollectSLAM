@@ -12,9 +12,33 @@
 
 ## Mon bilan personnel
 
-**Prénom :** …
+## Bilan personnel – Théo
 
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : …
-- Ce que je sais maintenant faire seul : …
-- Ce que je n'ai pas encore compris : …
-- Ce qui n'est pas terminé et où ça en est (nom de la branche) : …
+**Prénom :** Théo
+
+- **Ce que j'ai réalisé dans le projet :** Participation aux sprints 1, 2 et 3. Travail sur le panier : ajout et retrait des articles, calcul du total, limite de 10 articles et activation des 8 tests automatisés. TODO concernés : S3-03 à S3-08. Pull requests : …
+- **Ce que je sais maintenant faire seul :** Lancer le projet avec XAMPP et .NET, manipuler des listes en C#, modifier des méthodes et lancer les tests avec `dotnet test`.
+- **Ce que je n'ai pas encore compris :** Le fonctionnement complet des sessions et la gestion des formulaires POST.
+- **Ce qui n'est pas terminé et où ça en est :** Vérification du panier sur le site, validation des tests et documentation. Branche : …
+
+---
+
+## Bilan personnel – Alidis
+
+**Prénom :** Alidis
+
+- **Ce que j'ai réalisé dans le projet :** Participation à la mise en place du projet au sprint 1, au développement des fonctionnalités au sprint 2 et à l'avancement du panier au sprint 3. TODO réalisés : … Pull requests : …
+- **Ce que je sais maintenant faire seul :** Lancer l'application, naviguer dans les fichiers du projet, comprendre son organisation et récupérer les modifications avec Git.
+- **Ce que je n'ai pas encore compris :** Le fonctionnement de certaines méthodes et les échanges entre les différentes parties de l'application.
+- **Ce qui n'est pas terminé et où ça en est :** Vérification des fonctionnalités et finalisation des tâches restantes du sprint 3. Branche : …
+
+---
+
+## Bilan personnel – Contesse
+
+**Prénom :** Contesse
+
+- **Ce que j'ai réalisé dans le projet :** Participation à la découverte de la base de données au sprint 1, au développement de l'application au sprint 2 et aux vérifications du projet au sprint 3. TODO réalisés : … Pull requests : …
+- **Ce que je sais maintenant faire seul :** Lancer l'application, retrouver les fichiers importants du projet et tester les fonctionnalités depuis le navigateur.
+- **Ce que je n'ai pas encore compris :** Le fonctionnement de certaines méthodes C# et la communication entre les Models, Services, Controllers et Views.
+- **Ce qui n'est pas terminé et où ça en est :** Vérification des fonctionnalités, tests de recette et mise à jour de la documentation. Branche : …
