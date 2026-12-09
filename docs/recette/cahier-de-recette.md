@@ -8,18 +8,18 @@
 
 | N° | Sprint | Ce que je fais | Ce que je dois voir | Résultat (date, OK / KO) |
 |---|---|---|---|---|
-| 1 | 1 | J'ouvre la page d'accueil. | « ✔ Base de données connectée : 9 produits trouvés ». | |
-| 2 | 1 | Je clique sur « La carte ». | Les 9 produits s'affichent avec leur prix au format 9,00 €. | |
-| 3 | 2 | Je sélectionne un restaurant. | Le restaurant choisi est bien pris en compte. | |
-| 4 | 3 | Je choisis le restaurant République et j'ouvre la carte. | Les produits disponibles s'affichent. | |
-| 5 | 3 | J'ajoute un crousty classique avec une première sauce. | Le produit apparaît dans mon panier avec la bonne sauce. | |
-| 6 | 3 | J'ajoute un deuxième crousty classique avec une sauce différente. | Le panier affiche deux lignes distinctes pour les deux sauces. | |
-| 7 | 3 | J'ajoute un soda. | Le soda apparaît dans une troisième ligne du panier. | |
-| 8 | 3 | Je consulte le total du panier. | Le total affiché est de **20,50 €**. | |
-| 9 | 3 | Je clique sur « Retirer » pour supprimer le soda. | Le soda disparaît du panier et le total passe à **18,00 €**. | |
-| 10 | 3 | J'ajoute des articles jusqu'à atteindre 10 articles au total. | Le panier accepte les 10 articles. | |
-| 11 | 3 | J'essaie d'ajouter un 11e article. | L'ajout est refusé et un message indique que la limite de 10 articles est atteinte. | |
-| 12 | 3 | Je recharge la page après avoir rempli mon panier. | Le panier et le restaurant choisi sont conservés pendant la session. | |
+| 1 | 1 | J'ouvre la page d'accueil. | « ✔ Base de données connectée : 9 produits trouvés ». | OK 09/12/2026 |
+| 2 | 1 | Je clique sur « La carte ». | Les 9 produits s'affichent avec leur prix au format 9,00 €. | OK 09/12/2026|
+| 3 | 2 | Je sélectionne un restaurant. | Le restaurant choisi est bien pris en compte. | OK 09/12/2026|
+| 4 | 3 | Je choisis le restaurant République et j'ouvre la carte. | Les produits disponibles s'affichent. |OK 09/12/2026|
+| 5 | 3 | J'ajoute un crousty classique avec une première sauce. | Le produit apparaît dans mon panier avec la bonne sauce. | OK 09/12/2026|
+| 6 | 3 | J'ajoute un deuxième crousty classique avec une sauce différente. | Le panier affiche deux lignes distinctes pour les deux sauces. | OK 09/12/2026|
+| 7 | 3 | J'ajoute un soda. | Le soda apparaît dans une troisième ligne du panier. | OK 09/12/2026|
+| 8 | 3 | Je consulte le total du panier. | Le total affiché est de **20,50 €**. |OK 09/12/2026 |
+| 9 | 3 | Je clique sur « Retirer » pour supprimer le soda. | Le soda disparaît du panier et le total passe à **18,00 €**. |OK 09/12/2026 |
+| 10 | 3 | J'ajoute des articles jusqu'à atteindre 10 articles au total. | Le panier accepte les 10 articles. |OK 09/12/2026 |
+| 11 | 3 | J'essaie d'ajouter un 11e article. | L'ajout est refusé et un message indique que la limite de 10 articles est atteinte. | OK 09/12/2026|
+| 12 | 3 | Je recharge la page après avoir rempli mon panier. | Le panier et le restaurant choisi sont conservés pendant la session. | OK 09/12/2026|
 
 ## Bilan du sprint 3
 
