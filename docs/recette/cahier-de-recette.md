@@ -23,9 +23,9 @@
 
 ## Bilan du sprint 3
 
-- [ ] Le panier permet d'ajouter des articles.
-- [ ] Le total est correctement calculé.
-- [ ] Il est possible de retirer une ligne du panier.
-- [ ] La limite de 10 articles est respectée.
-- [ ] Les 8 tests automatisés du panier sont verts.
-- [ ] Les tests de recette ont été effectués.
+- [x] Le panier permet d'ajouter des articles.
+- [x] Le total est correctement calculé.
+- [x] Il est possible de retirer une ligne du panier.
+- [x] La limite de 10 articles est respectée.
+- [x] Les 8 tests automatisés du panier sont verts.
+- [x] Les tests de recette ont été effectués.
