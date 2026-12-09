@@ -49,6 +49,12 @@ Ce que fait le site aujourd'hui
 <img width="945" height="240" alt="image" src="https://github.com/user-attachments/assets/83a76c4d-9f4a-4b5d-ade4-5456917f38a6" />
 ---
 
+---
+Diagramme de classe 
+---
+---
+<img width="945" height="527" alt="image" src="https://github.com/user-attachments/assets/e3c1f0ce-b016-42d3-83fc-de41bdf61d59" />
+---
 
 Au départ, le site **démarre et fonctionne**, mais il fait peu de choses : la page d'accueil vérifie que la base de données répond, les autres pages existent mais sont vides. À chaque sprint, vous complétez les parties marquées `TODO` (voir [Où est mon travail ?](#où-est-mon-travail-)).
 
