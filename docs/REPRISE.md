@@ -16,12 +16,19 @@
 
 **Prénom :** Théo
 
-- **Ce que j'ai réalisé dans le projet :** Participation aux sprints 1, 2 et 3. Travail sur le panier : ajout et retrait des articles, calcul du total, limite de 10 articles et activation des 8 tests automatisés. TODO concernés : s1-05, s2-05, s2-04 s3-07 s3-08 . 
-- **Ce que je sais maintenant faire seul :** Lancer le projet avec XAMPP et .NET, manipuler des listes en C#, modifier des méthodes et lancer les tests avec `dotnet test`.
-- **Ce que je n'ai pas encore compris :** Le fonctionnement complet des sessions.
-- **Ce qui n'est pas terminé et où ça en est :** Vérification du panier sur le site, validation des tests et documentation. 
-
----
+Ce que j'ai réalisé :
+J'ai participé au développement du projet depuis le sprint 1, 2, 3.
+J'ai travaillé sur le panier : ajout d'articles, calcul du total et retrait des articles.
+J'ai mis en place la limite de 10 articles maximum.
+J'ai activé les 8 tests automatisés du panier.
+Ce que je n'ai pas compris :
+Le fonctionnement complet des sessions en ASP.NET Core.
+La gestion et la protection des formulaires envoyés en POST.
+Le fonctionnement de certaines parties du code.
+Ce que je n'ai pas terminé :
+Vérifier entièrement le fonctionnement du panier sur le site.
+Confirmer que les 8 tests automatisés passent.
+Finaliser les tests de recette et la documentation.
 
 ## Bilan personnel – Alidis
 
