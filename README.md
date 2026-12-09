@@ -41,10 +41,11 @@ Cette image qui montre le changement de prix quand on retire un produit avec le 
 ---
 <img width="945" height="418" alt="image" src="https://github.com/user-attachments/assets/3a09c22a-604a-4582-80c4-766e2827d3e0" />
 ---
----
+
+
 Ce que fait le site aujourd'hui
----
----
+
+
 <img width="945" height="240" alt="image" src="https://github.com/user-attachments/assets/83a76c4d-9f4a-4b5d-ade4-5456917f38a6" />
 ---
 
