@@ -93,9 +93,13 @@ public class PanierServiceTests
     }
 
     [Fact]
-    public void PeutAjouter_DixArticlesPlusUn_Refuse()
+  public void PeutAjouter_DixArticlesPlusUn_Refuse()
+    {
+        
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 10) };
         Assert.False(PanierService.PeutAjouter(panier, 1));
     }
 }
+}
+
