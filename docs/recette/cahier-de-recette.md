@@ -6,7 +6,7 @@
 >
 > Avant chaque fin de sprint, on **rejoue tous les tests** : si un test qui passait ne passe plus, c'est une **régression** à corriger en priorité.
 
-| N° | Sprint | Ce que je fais | Ce que je dois voir | Résultat (date, OK / KO) |
+| N° | Sprint | Ce que je fais | Ce que je dois voir
 |---|---|---|---|---|
 | 1 | 1 | J'ouvre la page d'accueil. | « ✔ Base de données connectée : 9 produits trouvés ». | OK 09/12/2026 |
 | 2 | 1 | Je clique sur « La carte ». | Les 9 produits s'affichent avec leur prix au format 9,00 €. | OK 09/12/2026|
