@@ -31,18 +31,18 @@ Projet collaboratif mené en méthode Agile/Scrum dans le cadre du BTS SIO optio
 | _Alidis IDI ISSILAMOU_ | _alidisidi_ | _Alidis S2-01_ |
 
 ---
-##Cette image montre le calcul total du panier, le bouton retirer sur chaque ligne, le restaurant choisi par le visiteur et les 10 articles maximum dans le panier 
+## Cette image montre le calcul total du panier, le bouton retirer sur chaque ligne, le restaurant choisi par le visiteur et les 10 articles maximum dans le panier 
 ---
 <img width="945" height="447" alt="image" src="https://github.com/user-attachments/assets/be991ed9-fe7e-4ad4-be0e-b7d57f738765" />
 ---
-##Cette image qui montre le changement de prix quand on retire un produit avec le montant total 
+## Cette image qui montre le changement de prix quand on retire un produit avec le montant total 
 ---
 <img width="945" height="418" alt="image" src="https://github.com/user-attachments/assets/3a09c22a-604a-4582-80c4-766e2827d3e0" />
 ---
 ## Ce que fait le site aujourd'hui
 ---
 <img width="945" height="240" alt="image" src="https://github.com/user-attachments/assets/83a76c4d-9f4a-4b5d-ade4-5456917f38a6" />
-
+---
 
 
 Au départ, le site **démarre et fonctionne**, mais il fait peu de choses : la page d'accueil vérifie que la base de données répond, les autres pages existent mais sont vides. À chaque sprint, vous complétez les parties marquées `TODO` (voir [Où est mon travail ?](#où-est-mon-travail-)).
