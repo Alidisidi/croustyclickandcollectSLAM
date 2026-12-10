@@ -29,6 +29,8 @@ Ce que je n'ai pas terminé :
 Vérifier entièrement le fonctionnement du panier sur le site.
 Confirmer que les 8 tests automatisés passent.
 Finaliser les tests de recette et la documentation.
+pull request : https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/15
+
 
 ## Bilan personnel – Alidis
 
