@@ -40,11 +40,12 @@ https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/16
 
 **Prénom :** Alidis
 
-- **Ce que j'ai réalisé dans le projet :** Participation à la mise en place du projet au sprint 1, au développement des fonctionnalités au sprint 2 et à l'avancement du panier au sprint 3. TODO réalisés : s1-04 s2-06, s2-07, s3-01 s3-02 s3-04 
+- **Ce que j'ai réalisé dans le projet :** Participation à la mise en place du projet au sprint 1, au développement des fonctionnalités au sprint 2 et à l'avancement du panier au sprint 3. TODO réalisés : s3-03, s3-07, s2-04
 - **Ce que je sais maintenant faire seul :** Lancer l'application, naviguer dans les fichiers du projet, comprendre son organisation et récupérer les modifications avec Git.
 - **Ce que je n'ai pas encore compris :** Le fonctionnement de certaines méthodes.
 - **Ce qui n'est pas terminé et où ça en est :** Vérification des fonctionnalités et finalisation des tâches restantes du sprint 3. 
-
+pull request : https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/9
+https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/17
 ---
 
 ## Bilan personnel – Contesse
