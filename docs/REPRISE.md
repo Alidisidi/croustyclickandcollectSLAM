@@ -17,7 +17,8 @@
 **Prénom :** Théo
 
 Ce que j'ai réalisé :
-J'ai participé au développement du projet depuis le sprint 1, 2, 3.
+J'ai participé au développement du projet depuis le sprint 3.
+TODO réalise : s3-01,  s3-04, s3-02, s3-08
 J'ai travaillé sur le panier : ajout d'articles, calcul du total et retrait des articles.
 J'ai mis en place la limite de 10 articles maximum.
 J'ai activé les 8 tests automatisés du panier.
@@ -30,6 +31,9 @@ Vérifier entièrement le fonctionnement du panier sur le site.
 Confirmer que les 8 tests automatisés passent.
 Finaliser les tests de recette et la documentation.
 pull request : https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/15
+https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/18
+https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/23
+https://github.com/Alidisidi/croustyclickandcollectSLAM/pull/16
 
 
 ## Bilan personnel – Alidis
